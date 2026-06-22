@@ -6,6 +6,8 @@ authors:
   - Alex Piechowski <alex@piechowski.io>
 
 targets:
+ExegolDebri:
+    main: src/ExegolDebri.cr
   attack:
     main: src/attack.cr
   afk:
